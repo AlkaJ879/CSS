@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+<style>
+  .blog-section {
+    width: 90%;
+    margin: auto;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ccc;
+  }
+  .blog-post {
+    width: 45%;
+    float: left;
+    margin: 2%;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background-color: white;
+  }
+  img[src$=".jpg"] {
+    width: 100%;
+    height: auto;
+    border-radius:0 10px ;
+  }
+  .blog-post h3 {
+    margin-top: 10px;
+    font-size: 20px;
+  }
+  a[href^="https"] {
+    color: red;
+  }
+  a {
+    text-decoration: none;
+    color: blue;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  @media screen and (max-width: 600px) {
+    .blog-post {
+      width: 90%;
+      float: none;
+      margin: 10px auto;
+      font-size: 14px;
+    }
+  }
+  @media screen and (orientation: portrait) {
+    .blog-section {
+      background-color: lightyellow;
+    }
+  }
+
+  .clear {
+    clear: both;
+  }
+
+</style>
+</head>
+<body>
+
+  <div class="blog-section">
+    <h2>Featured Blog Posts</h2>
+
+    <div class="blog-post">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb8UQ_KtitzlRqC2rCQuAB5EgUvLLVeLWQIA&s" alt="Blog 1 Image">
+      <h3>The Art of Simplicity</h3>
+      <p>Learn how simplicity improves design, focus, and creativity in every project.</p>
+      <a href="https://example.com/post1">Read More</a>
+    </div>
+
+    <div class="blog-post">
+      <img src="C:\Users\LENOVO\Downloads\16829080_5741168.jpg" width="300px" height="200px" alt="Blog 2 Image">
+      <h3>Building Consistent UX</h3>
+      <p>Explore the importance of maintaining consistent user experiences across platforms.</p>
+      <a href="http://example.org/post2">Read More</a>
+    </div>
+
+    <div class="clear"></div>
+  </div>
+
+</body>
+</html>

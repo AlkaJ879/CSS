@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+    }
+    .gradient {
+      background: linear-gradient(to bottom, #7E7E87, #BDA679);
+        float: left;
+        width: 50%;
+        height: 695px;
+    }
+    .login {
+    float: right;
+    width: 50%;
+    }
+
+    h2 {
+    color:brown ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+  .box {
+    width: 600px;
+    margin: 100px auto;
+  }
+   input[type="email"],
+  input[type="password"] {
+    width: 97%;
+    padding: 8px;
+    border: 1px solid black;
+    margin-bottom: 15px;
+  }
+
+  .checkbox {
+    padding-bottom: 20px;
+  }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: orangered;
+      color: white;
+      font-weight: bold;
+      border: none;
+    }
+
+    @media only screen and (max-width: 800px) {
+        .gradient {
+            display: none;
+        } 
+        .login {
+          float: none;
+          width: 100%;
+        }
+    }
+   @media only screen and (max-width: 1300px ) {
+        .box {
+         padding: 80px 0;
+          width: 80%;
+        }
+   }
+</style>
+<body>
+    <div class="gradient"></div>
+    <div class="login">
+     <div class="box">
+       <h2>Login Form</h2>
+        <form>
+        <label for="email" style="font-weight: bold; font-family: Arial, Helvetica, sans-serif;">Email :</label><br><br>
+        <input type="email" id="email"><br>
+
+        <label for="password" style="font-weight: bold; font-family: Arial, Helvetica, sans-serif;">Password :</label><br><br>
+        <input type="password" id="password"><br>
+
+        <div class="checkbox">
+          <input type="checkbox" id="remember">
+          <label for="remember" style="font-family: Arial, Helvetica, sans-serif;">Remember Me</label>
+        </div>
+
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
